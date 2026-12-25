@@ -2,7 +2,7 @@
 
 I build mobile apps, small games and web tools from Istanbul, and I make videos about it on [YouTube](https://www.youtube.com/@epheai) (in Turkish).
 
-I work with AI coding agents every day. I decide what to build, write the brief, review the result and ship it. They write a good part of the code.
+I work with AI coding agents every day. I decide what to build, write the brief, review the result and ship it.
 
 [![88 Keys, a browser game played on a piano](https://ephe-ai.github.io/88-keys/og.jpg)](https://ephe-ai.github.io/88-keys/)
 
